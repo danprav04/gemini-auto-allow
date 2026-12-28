@@ -1,0 +1,24 @@
+# Secrets & signing keys (never commit)
+*.pem
+keys/
+.env
+.env.*
+
+# Build / release outputs
+dist/
+dist-release/
+dist-cws/
+*.crx
+*.zip
+update.xml
+SHA256SUMS.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+node_modules/
+__pycache__/
+*.pyc

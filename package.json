@@ -1,0 +1,13 @@
+{
+  "name": "gemini-auto-allow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome MV3 extension that automatically clicks Allow on Gemini web tool/app permission prompts.",
+  "scripts": {
+    "test": "node --test tests/matcher.test.mjs",
+    "icons": "python scripts/generate_icons.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

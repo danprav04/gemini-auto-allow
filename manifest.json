@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Auto Allow",
+  "version": "1.0.0",
+  "description": "Automatically clicks Allow on Gemini web tool and app permission prompts (such as 'Let Gemini share info to complete your task?').",
+  "homepage_url": "https://github.com/danprav04/gemini-auto-allow",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Gemini Auto Allow",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "src/matcher.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
